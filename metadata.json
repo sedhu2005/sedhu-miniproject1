@@ -1,0 +1,8 @@
+
+{
+  "name": "EduPath AI - Student Career & Higher Studies Recommendation System",
+  "description": "A sophisticated AI-powered platform for undergraduate students to discover career paths, postgraduate programs, entrance exams, and top universities based on their academic profile and skills.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
